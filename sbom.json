@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T17:56:08Z",
+  "generated": "2026-11-14T22:10:23Z",
   "image": "languagetool",
   "tags": {
     "pkg-amd64": {
       "app_version": "20260925,1",
       "arch": "amd64",
-      "generated": "2026-11-04T17:53:53Z",
+      "generated": "2026-11-14T22:08:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -613,7 +613,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1512,9 +1512,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "20261010,1",
+      "app_version": "20261106,1",
       "arch": "amd64",
-      "generated": "2026-11-04T17:54:48Z",
+      "generated": "2026-11-14T22:09:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1798,7 +1798,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1903,7 +1903,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.1.4.1"
+            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -1917,21 +1917,21 @@
               "LGPL21+"
             ],
             "name": "languagetool",
-            "version": "20261010,1"
+            "version": "20261106,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lcms2",
-            "version": "2.19.1"
+            "version": "2.20"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.2.0"
+            "version": "4.3.0"
           },
           {
             "licenses": [
@@ -2086,7 +2086,7 @@
               "GPLv2"
             ],
             "name": "openjdk25",
-            "version": "25.0.5.0.3+1.f.1_1"
+            "version": "25.0.5.0.3+1.f.1_2"
           },
           {
             "licenses": [
@@ -2100,7 +2100,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -2122,7 +2122,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -2206,22 +2206,17 @@
           {
             "name": "com.fasterxml.jackson.core:jackson-annotations",
             "purl": "",
-            "version": "2.18.9"
+            "version": "2.18.11"
           },
           {
             "name": "com.fasterxml.jackson.core:jackson-core",
             "purl": "",
-            "version": "2.18.9"
+            "version": "2.18.11"
           },
           {
             "name": "com.fasterxml.jackson.core:jackson-databind",
             "purl": "",
-            "version": "2.18.9"
-          },
-          {
-            "name": "com.github.ben-manes.caffeine:caffeine",
-            "purl": "",
-            "version": "3.2.0"
+            "version": "2.18.11"
           },
           {
             "name": "com.github.lucene-gosen:lucene-gosen",
@@ -2232,11 +2227,6 @@
             "name": "com.github.stephenc.jcip:jcip-annotations",
             "purl": "",
             "version": "1.0-1"
-          },
-          {
-            "name": "com.github.waffle:waffle-jna",
-            "purl": "",
-            "version": "3.3.0"
           },
           {
             "name": "com.gitlab.dumonts:hunspell",
@@ -2261,7 +2251,7 @@
           {
             "name": "com.google.errorprone:error_prone_annotations",
             "purl": "",
-            "version": "2.41.0"
+            "version": "2.50.0"
           },
           {
             "name": "com.google.guava:failureaccess",
@@ -2271,7 +2261,7 @@
           {
             "name": "com.google.guava:guava",
             "purl": "",
-            "version": "33.5.0-jre"
+            "version": "33.7.2-jre"
           },
           {
             "name": "com.google.guava:listenablefuture",
@@ -2809,11 +2799,6 @@
             "version": "2.2.0"
           },
           {
-            "name": "org.checkerframework:checker-qual",
-            "purl": "",
-            "version": "3.32.0"
-          },
-          {
             "name": "org.codehaus.mojo:animal-sniffer-annotations",
             "purl": "",
             "version": "1.27"
@@ -2871,7 +2856,7 @@
           {
             "name": "org.jspecify:jspecify",
             "purl": "",
-            "version": "1.0.0"
+            "version": "1.0.1"
           },
           {
             "name": "org.languagetool:asturian-pos-dict",
@@ -2931,7 +2916,7 @@
           {
             "name": "org.mariadb.jdbc:mariadb-java-client",
             "purl": "",
-            "version": "3.4.1"
+            "version": "3.5.11"
           },
           {
             "name": "org.mybatis:mybatis",
@@ -2947,11 +2932,6 @@
             "name": "org.reactivestreams:reactive-streams",
             "purl": "",
             "version": "1.0.4"
-          },
-          {
-            "name": "org.slf4j:jcl-over-slf4j",
-            "purl": "",
-            "version": "2.0.7"
           },
           {
             "name": "org.slf4j:slf4j-api",
@@ -3011,13 +2991,13 @@
         "dotnet": 0,
         "freebsd": 90,
         "go": 0,
-        "java": 165,
+        "java": 161,
         "node": 0,
         "php": 0,
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 257
+        "total": 253
       }
     }
   }
