@@ -18,13 +18,8 @@ LanguageTool is an open-source proofreading tool for English, French, German, Sp
 | **Source** | [https://github.com/languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) |
 | **Website** | [https://languagetool.org](https://languagetool.org) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Alternative build. |
-| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -113,6 +108,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **LanguageTool** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install languagetool
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -160,6 +163,12 @@ Open `http://<server>:8010` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8010` | TCP | HTTP API |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Alternative build. |
+| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
