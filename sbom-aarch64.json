@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T11:36:22Z",
+  "generated": "2026-12-13T11:55:17Z",
   "image": "languagetool",
   "tags": {
     "pkg-aarch64": {
       "app_version": "20260925_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-13T11:33:10Z",
+      "generated": "2026-12-13T11:51:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1528,7 +1528,7 @@
     "pkg-latest-aarch64": {
       "app_version": "20261106_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-13T11:33:15Z",
+      "generated": "2026-12-13T11:51:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
