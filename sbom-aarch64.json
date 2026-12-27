@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T11:55:17Z",
+  "generated": "2026-12-27T23:09:14Z",
   "image": "languagetool",
   "tags": {
     "pkg-aarch64": {
       "app_version": "20260925_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-13T11:51:51Z",
+      "generated": "2026-12-27T23:06:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -534,7 +534,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -605,7 +605,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1528,7 +1528,7 @@
     "pkg-latest-aarch64": {
       "app_version": "20261106_1,1",
       "arch": "aarch64",
-      "generated": "2026-12-13T11:51:56Z",
+      "generated": "2026-12-27T23:06:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1789,7 +1789,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1952,7 +1952,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -2050,7 +2050,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2114,7 +2114,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -2128,7 +2128,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -2143,7 +2143,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -2186,7 +2186,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -3008,7 +3008,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           }
         ],
         "ruby": [],
