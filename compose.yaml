@@ -3,7 +3,7 @@ name: languagetool
 x-daemonless:
   title: "LanguageTool"
   icon: ":material-spellcheck:"
-  category: "Utilities"
+  category: "Productivity & Docs"
   description: "LanguageTool is an open-source proofreading tool for English, French, German, Spanish, Portuguese, Dutch, and many other languages. It detects grammar, style, and spelling errors that a simple spell checker cannot find, such as subject-verb agreement problems, incorrect articles, and commonly confused words."
   upstream_url: "https://github.com/languagetool-org/languagetool"
   web_url: "https://languagetool.org"
